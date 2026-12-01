@@ -414,5 +414,17 @@
       "dd05f6b63cb654859a",
       "f368a2139b92ce77d0"
     ]
+  },
+  {
+    "id": "2026-12-02",
+    "date": "2026-12-02",
+    "title": "AI 编码两日精选",
+    "description": "模型、Agent、Harness 与 Pi 的新变化。",
+    "itemIds": [
+      "0fccb462c0de8818b0",
+      "b05b0970f38a37d6c1",
+      "9b83cc9ba986d0834c",
+      "58cacbea92d686c370"
+    ]
   }
 ]
