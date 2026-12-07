@@ -1,7 +1,7 @@
 {
-  "lastAttemptAt": "2026-12-06T08:55:33.136Z",
-  "lastSuccessAt": "2026-12-06T08:55:33.136Z",
-  "mode": "已完成采集：新增 6 条，处理 6 条候选",
+  "lastAttemptAt": "2026-12-07T09:52:59.706Z",
+  "lastSuccessAt": "2026-12-07T09:52:59.706Z",
+  "mode": "已完成采集：新增 5 条，处理 6 条候选",
   "sources": [
     {
       "name": "Bluesky · Simon Willison",
@@ -111,7 +111,7 @@
     {
       "name": "Gemini CLI",
       "ok": true,
-      "message": "发现 1 条候选"
+      "message": "发现 2 条候选"
     },
     {
       "name": "Anthropic",
@@ -136,12 +136,12 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 10 条候选；订阅文章引用发现 76 条链接，近期待读取 10 条"
+      "message": "发现 9 条候选；订阅文章引用发现 72 条链接，近期待读取 9 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
   "xEnabled": false,
-  "added": 6,
+  "added": 5,
   "summaryDiagnostics": [],
   "xPublicEnabled": true
 }
