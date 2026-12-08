@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-12-07T09:52:59.706Z",
-  "lastSuccessAt": "2026-12-07T09:52:59.706Z",
+  "lastAttemptAt": "2026-12-08T11:53:36.360Z",
+  "lastSuccessAt": "2026-12-08T11:53:36.360Z",
   "mode": "已完成采集：新增 5 条，处理 6 条候选",
   "sources": [
     {
@@ -36,7 +36,7 @@
     {
       "name": "Hugging Face Blog",
       "ok": true,
-      "message": "发现 928 条候选"
+      "message": "发现 930 条候选"
     },
     {
       "name": "InfoQ AI",
@@ -136,7 +136,7 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 9 条候选；订阅文章引用发现 72 条链接，近期待读取 9 条"
+      "message": "发现 4 条候选；订阅文章引用发现 64 条链接，近期待读取 4 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
