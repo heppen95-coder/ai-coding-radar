@@ -1,12 +1,12 @@
 {
-  "lastAttemptAt": "2026-12-09T12:49:51.755Z",
-  "lastSuccessAt": "2026-12-09T12:49:51.755Z",
-  "mode": "已完成采集：新增 4 条，处理 6 条候选",
+  "lastAttemptAt": "2026-12-10T15:25:27.278Z",
+  "lastSuccessAt": "2026-12-10T15:25:27.278Z",
+  "mode": "已完成采集：新增 5 条，处理 6 条候选",
   "sources": [
     {
       "name": "Bluesky · Simon Willison",
       "ok": true,
-      "message": "发现 47 条候选"
+      "message": "发现 48 条候选"
     },
     {
       "name": "Bluesky · Geoffrey Huntley",
@@ -36,7 +36,7 @@
     {
       "name": "Hugging Face Blog",
       "ok": true,
-      "message": "发现 930 条候选"
+      "message": "发现 933 条候选"
     },
     {
       "name": "InfoQ AI",
@@ -56,7 +56,7 @@
     {
       "name": "秋橙 · Builder",
       "ok": true,
-      "message": "发现 0 条候选；发现 46 条新的 X 原帖引用"
+      "message": "发现 0 条候选；发现 47 条新的 X 原帖引用"
     },
     {
       "name": "智源社区",
@@ -116,7 +116,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "message": "发现 6 条候选"
+      "message": "发现 4 条候选"
     },
     {
       "name": "OpenAI Developers",
@@ -136,12 +136,12 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 9 条候选；订阅文章引用发现 69 条链接，近期待读取 9 条"
+      "message": "发现 12 条候选；订阅文章引用发现 77 条链接，近期待读取 12 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
   "xEnabled": false,
-  "added": 4,
+  "added": 5,
   "summaryDiagnostics": [],
   "xPublicEnabled": true
 }
