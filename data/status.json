@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-12-12T15:38:11.992Z",
-  "lastSuccessAt": "2026-12-12T15:38:11.992Z",
+  "lastAttemptAt": "2026-12-13T14:29:08.225Z",
+  "lastSuccessAt": "2026-12-13T14:29:08.225Z",
   "mode": "已完成采集：新增 4 条，处理 6 条候选",
   "sources": [
     {
@@ -106,7 +106,7 @@
     {
       "name": "Codex",
       "ok": true,
-      "message": "发现 4 条候选"
+      "message": "发现 5 条候选"
     },
     {
       "name": "Gemini CLI",
@@ -116,7 +116,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "message": "发现 4 条候选"
+      "message": "发现 2 条候选"
     },
     {
       "name": "OpenAI Developers",
