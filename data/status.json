@@ -1,7 +1,7 @@
 {
-  "lastAttemptAt": "2026-12-13T14:29:08.225Z",
-  "lastSuccessAt": "2026-12-13T14:29:08.225Z",
-  "mode": "已完成采集：新增 4 条，处理 6 条候选",
+  "lastAttemptAt": "2026-12-14T15:42:47.739Z",
+  "lastSuccessAt": "2026-12-14T15:42:47.739Z",
+  "mode": "已完成采集：新增 5 条，处理 6 条候选",
   "sources": [
     {
       "name": "Bluesky · Simon Willison",
@@ -76,7 +76,7 @@
     {
       "name": "DeepSeek · 官方模型仓库",
       "ok": true,
-      "message": "发现 0 条候选"
+      "message": "发现 1 条候选"
     },
     {
       "name": "智谱 GLM · 官方模型仓库",
@@ -111,7 +111,7 @@
     {
       "name": "Gemini CLI",
       "ok": true,
-      "message": "发现 2 条候选"
+      "message": "发现 1 条候选"
     },
     {
       "name": "Anthropic",
@@ -141,7 +141,7 @@
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
   "xEnabled": false,
-  "added": 4,
+  "added": 5,
   "summaryDiagnostics": [],
   "xPublicEnabled": true
 }
