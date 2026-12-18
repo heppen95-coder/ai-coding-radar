@@ -1,12 +1,12 @@
 {
-  "lastAttemptAt": "2026-12-17T07:20:32.572Z",
-  "lastSuccessAt": "2026-12-17T07:20:32.572Z",
-  "mode": "已完成采集：新增 4 条，处理 6 条候选",
+  "lastAttemptAt": "2026-12-18T06:40:07.451Z",
+  "lastSuccessAt": "2026-12-18T06:40:07.451Z",
+  "mode": "已完成采集：新增 5 条，处理 6 条候选",
   "sources": [
     {
       "name": "Bluesky · Simon Willison",
       "ok": true,
-      "message": "发现 46 条候选"
+      "message": "发现 45 条候选"
     },
     {
       "name": "Bluesky · Geoffrey Huntley",
@@ -36,7 +36,7 @@
     {
       "name": "Hugging Face Blog",
       "ok": true,
-      "message": "发现 941 条候选"
+      "message": "发现 944 条候选"
     },
     {
       "name": "InfoQ AI",
@@ -106,12 +106,12 @@
     {
       "name": "Codex",
       "ok": true,
-      "message": "发现 1 条候选"
+      "message": "发现 2 条候选"
     },
     {
       "name": "Gemini CLI",
       "ok": true,
-      "message": "发现 1 条候选"
+      "message": "发现 2 条候选"
     },
     {
       "name": "Anthropic",
@@ -136,12 +136,12 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 12 条候选；订阅文章引用发现 100 条链接，近期待读取 12 条"
+      "message": "发现 12 条候选；订阅文章引用发现 107 条链接，近期待读取 12 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
   "xEnabled": false,
-  "added": 4,
+  "added": 5,
   "summaryDiagnostics": [],
   "xPublicEnabled": true
 }
