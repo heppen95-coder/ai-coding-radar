@@ -1,12 +1,12 @@
 {
-  "lastAttemptAt": "2026-12-19T06:17:23.035Z",
-  "lastSuccessAt": "2026-12-19T06:17:23.035Z",
+  "lastAttemptAt": "2026-12-20T06:25:21.993Z",
+  "lastSuccessAt": "2026-12-20T06:25:21.993Z",
   "mode": "已完成采集：新增 5 条，处理 6 条候选",
   "sources": [
     {
       "name": "Bluesky · Simon Willison",
       "ok": true,
-      "message": "发现 45 条候选"
+      "message": "发现 44 条候选"
     },
     {
       "name": "Bluesky · Geoffrey Huntley",
@@ -136,7 +136,7 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 12 条候选；订阅文章引用发现 107 条链接，近期待读取 12 条"
+      "message": "发现 12 条候选；订阅文章引用发现 116 条链接，近期待读取 12 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
