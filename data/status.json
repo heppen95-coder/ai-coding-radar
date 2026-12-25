@@ -1,7 +1,7 @@
 {
-  "lastAttemptAt": "2026-12-24T07:28:01.906Z",
+  "lastAttemptAt": "2026-12-25T07:42:37.180Z",
   "lastSuccessAt": "2026-12-24T07:28:01.906Z",
-  "mode": "已完成采集：新增 5 条，处理 6 条候选",
+  "mode": "部分更新：新增 0 条；6 条摘要未完成",
   "sources": [
     {
       "name": "Bluesky · Simon Willison",
@@ -136,12 +136,49 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 12 条候选；订阅文章引用发现 125 条链接，近期待读取 12 条"
+      "message": "发现 12 条候选；订阅文章引用发现 133 条链接，近期待读取 12 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
   "xEnabled": false,
-  "added": 5,
-  "summaryDiagnostics": [],
+  "added": 0,
+  "summaryDiagnostics": [
+    {
+      "source": "X · @OpenAIDevs",
+      "httpStatus": null,
+      "providerCode": null,
+      "reason": "request_failed"
+    },
+    {
+      "source": "X · @OpenAIDevs",
+      "httpStatus": null,
+      "providerCode": null,
+      "reason": "request_failed"
+    },
+    {
+      "source": "智源社区",
+      "httpStatus": null,
+      "providerCode": null,
+      "reason": "request_failed"
+    },
+    {
+      "source": "Latent Space",
+      "httpStatus": null,
+      "providerCode": null,
+      "reason": "request_failed"
+    },
+    {
+      "source": "InfoQ AI",
+      "httpStatus": null,
+      "providerCode": null,
+      "reason": "request_failed"
+    },
+    {
+      "source": "InfoQ AI",
+      "httpStatus": null,
+      "providerCode": null,
+      "reason": "request_failed"
+    }
+  ],
   "xPublicEnabled": true
 }
