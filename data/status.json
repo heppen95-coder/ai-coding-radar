@@ -1,12 +1,12 @@
 {
-  "lastAttemptAt": "2026-12-27T07:18:47.943Z",
+  "lastAttemptAt": "2026-12-28T08:13:19.657Z",
   "lastSuccessAt": "2026-12-24T07:28:01.906Z",
   "mode": "部分更新：新增 0 条；6 条摘要未完成",
   "sources": [
     {
       "name": "Bluesky · Simon Willison",
       "ok": true,
-      "message": "发现 44 条候选"
+      "message": "发现 43 条候选"
     },
     {
       "name": "Bluesky · Geoffrey Huntley",
@@ -41,7 +41,7 @@
     {
       "name": "InfoQ AI",
       "ok": true,
-      "message": "发现 15 条候选"
+      "message": "发现 14 条候选"
     },
     {
       "name": "MIT Technology Review · AI",
@@ -162,13 +162,13 @@
       "reason": "request_failed"
     },
     {
-      "source": "Latent Space",
+      "source": "53AI",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
     },
     {
-      "source": "InfoQ AI",
+      "source": "智源社区",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
