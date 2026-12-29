@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-28T08:13:19.657Z",
+  "lastAttemptAt": "2026-12-29T08:23:05.396Z",
   "lastSuccessAt": "2026-12-24T07:28:01.906Z",
   "mode": "部分更新：新增 0 条；6 条摘要未完成",
   "sources": [
@@ -116,7 +116,7 @@
     {
       "name": "Anthropic",
       "ok": true,
-      "message": "发现 2 条候选"
+      "message": "发现 0 条候选"
     },
     {
       "name": "OpenAI Developers",
@@ -136,7 +136,7 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 12 条候选；订阅文章引用发现 122 条链接，近期待读取 12 条"
+      "message": "发现 12 条候选；订阅文章引用发现 110 条链接，近期待读取 12 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
@@ -150,7 +150,7 @@
       "reason": "request_failed"
     },
     {
-      "source": "Bluesky · Simon Willison",
+      "source": "X · @OpenAIDevs",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
@@ -162,7 +162,7 @@
       "reason": "request_failed"
     },
     {
-      "source": "53AI",
+      "source": "Latent Space",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
