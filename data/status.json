@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-30T07:57:39.518Z",
+  "lastAttemptAt": "2026-12-31T07:58:49.700Z",
   "lastSuccessAt": "2026-12-24T07:28:01.906Z",
   "mode": "部分更新：新增 0 条；6 条摘要未完成",
   "sources": [
@@ -136,7 +136,7 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 12 条候选；订阅文章引用发现 110 条链接，近期待读取 12 条"
+      "message": "发现 9 条候选；订阅文章引用发现 96 条链接，近期待读取 9 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
@@ -144,7 +144,7 @@
   "added": 0,
   "summaryDiagnostics": [
     {
-      "source": "X · @OpenAIDevs",
+      "source": "X · @badlogicgames",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
@@ -168,13 +168,13 @@
       "reason": "request_failed"
     },
     {
-      "source": "Bluesky · Simon Willison",
+      "source": "Latent Space",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
     },
     {
-      "source": "Simon Willison",
+      "source": "智源社区",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
