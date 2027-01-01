@@ -1,12 +1,12 @@
 {
-  "lastAttemptAt": "2026-12-31T07:58:49.700Z",
+  "lastAttemptAt": "2027-01-01T08:26:41.187Z",
   "lastSuccessAt": "2026-12-24T07:28:01.906Z",
   "mode": "部分更新：新增 0 条；6 条摘要未完成",
   "sources": [
     {
       "name": "Bluesky · Simon Willison",
       "ok": true,
-      "message": "发现 43 条候选"
+      "message": "发现 42 条候选"
     },
     {
       "name": "Bluesky · Geoffrey Huntley",
@@ -41,7 +41,7 @@
     {
       "name": "InfoQ AI",
       "ok": true,
-      "message": "发现 14 条候选"
+      "message": "发现 15 条候选"
     },
     {
       "name": "MIT Technology Review · AI",
@@ -136,7 +136,7 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 9 条候选；订阅文章引用发现 96 条链接，近期待读取 9 条"
+      "message": "发现 11 条候选；订阅文章引用发现 99 条链接，近期待读取 11 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
@@ -168,13 +168,13 @@
       "reason": "request_failed"
     },
     {
-      "source": "Latent Space",
+      "source": "Simon Willison",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
     },
     {
-      "source": "智源社区",
+      "source": "Latent Space",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
