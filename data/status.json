@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2027-01-01T08:26:41.187Z",
+  "lastAttemptAt": "2027-01-02T07:46:32.814Z",
   "lastSuccessAt": "2026-12-24T07:28:01.906Z",
   "mode": "部分更新：新增 0 条；6 条摘要未完成",
   "sources": [
@@ -111,7 +111,7 @@
     {
       "name": "Gemini CLI",
       "ok": true,
-      "message": "发现 2 条候选"
+      "message": "发现 1 条候选"
     },
     {
       "name": "Anthropic",
@@ -136,7 +136,7 @@
     {
       "name": "X · 免费公开嵌入",
       "ok": true,
-      "message": "发现 11 条候选；订阅文章引用发现 99 条链接，近期待读取 11 条"
+      "message": "发现 12 条候选；订阅文章引用发现 101 条链接，近期待读取 12 条"
     }
   ],
   "sourceCheckAt": "2026-10-17T08:26:45.919Z",
@@ -174,7 +174,7 @@
       "reason": "request_failed"
     },
     {
-      "source": "Latent Space",
+      "source": "智源社区",
       "httpStatus": null,
       "providerCode": null,
       "reason": "request_failed"
